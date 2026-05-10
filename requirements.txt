@@ -1,0 +1,5 @@
+kalshi_python_sync
+deepseek
+python-dotenv
+requests
+pytest
